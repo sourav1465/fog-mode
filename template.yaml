@@ -13,6 +13,11 @@ Resources:
     Properties:
       CodeUri: src/
       Handler: app.lambda_handler
+      Events:
+        EveryFifteenMinutes:
+          Type: Schedule
+          Properties:
+            Schedule: rate(15 minutes)
       Environment:
         Variables:
           TRIPS_TABLE: FogModeTrips
