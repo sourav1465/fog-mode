@@ -26,3 +26,31 @@ Resources:
           TRAINTRACK_URL: ""
           TELEGRAM_BOT_TOKEN: ""
           TELEGRAM_CHAT_ID: ""
+
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: src/
+      Handler: api.lambda_handler
+      Events:
+        ListTrips:
+          Type: Api
+          Properties:
+            Path: /trips
+            Method: get
+        AddTrip:
+          Type: Api
+          Properties:
+            Path: /trips
+            Method: post
+        CheckTrip:
+          Type: Api
+          Properties:
+            Path: /trips/{trip_id}/check
+            Method: get
+      Environment:
+        Variables:
+          TRIPS_TABLE: FogModeTrips
+          DYNAMODB_ENDPOINT: ""
+          DYNAMODB_REGION: ap-south-1
+          TRAINTRACK_URL: ""
