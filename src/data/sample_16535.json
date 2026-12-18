@@ -6,4 +6,4 @@
     {"type": "Departed", "station": "Demo Station 2", "code": "DS2", "datetime": "2026-12-17T19:20:00", "delay": "00:35"},
     {"type": "Arrived",  "station": "Demo Station 3", "code": "DS3", "datetime": "2026-12-17T21:40:00", "delay": "01:10"}
   ]
-}
+} 
